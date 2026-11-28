@@ -1,6 +1,10 @@
-﻿build/
+build/
 *.pdb
 *.log
 *.tmp
 .vs/
 __pycache__/
+
+# Rebuild output and private binary inputs
+/build/modern/
+/installer/modern/assets/
