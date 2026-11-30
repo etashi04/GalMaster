@@ -65,4 +65,4 @@ Steam판 **GalMaster** 비공식 한국어 패치 저장소입니다.
 - 원본 영상 위에 한국어 자막을 추가하므로 영상의 중국어 문구는 그대로 남습니다.
 - 다른 빌드·운영체제 및 다른 모드와의 병용은 미검증입니다. 기존 시험판은 먼저 복구하세요.
 - 첫 실행은 초기화로 더 오래 걸릴 수 있습니다.
-- 제3자 구성요소의 라이선스는 [제3자 라이선스 전문](distribution/제3자_라이선스_고지.txt)을 확인하세요. 포함 구성요소: BepInEx, HarmonyX, MonoMod, Mono.Cecil, Unity Doorstop, 나눔스퀘어라운드.
+- 제3자 구성요소의 라이선스는 [제3자 라이선스 전문](THIRD_PARTY_NOTICES.txt)을 확인하세요. 포함 구성요소: BepInEx, HarmonyX, MonoMod, Mono.Cecil, Unity Doorstop, 나눔스퀘어라운드.
